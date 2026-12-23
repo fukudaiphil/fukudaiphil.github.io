@@ -36,12 +36,14 @@
       <!-- 開催予定の演奏会 -->
       {% assign sorted_events = site.data.events | sort: "date" %}
       {% assign upcoming_count = 0 %}
+      {% assign has_upcoming_regular = false %}
 
       {% for concert in sorted_events %}
         {% if concert.status == "announced" or concert.status == "accepting" or concert.status == "closed" %}
 
           <div class="card">
             {% if concert.type == "regular" %}
+              {% assign has_upcoming_regular = true %}
               <h2 class="heading">定期演奏会のお知らせ</h2>
             {% else %}
               <h2 class="heading">その他演奏会のお知らせ</h2>
@@ -61,11 +63,48 @@
         {% endif %}
       {% endfor %}
 
-      {% if upcoming_count == 0 %}
+      <!-- 最新の開催終了した定期演奏会を取得 -->
+      {% assign latest_finished = site.data.events
+        | where: "type", "regular"
+        | where: "status", "finished"
+        | sort: "id"
+        | last %}
+      
+      {% if has_upcoming_regular == false and latest_finished %}
+      
+        <!-- 定期演奏会終了後のお礼 -->
+        <div class="card">
+          <h2 class="heading">
+            {{ latest_finished.title | escape }} 終演のご報告
+          </h2>
+      
+          <p>
+            {{ latest_finished.title | escape }}は無事終演いたしました。
+          </p>
+      
+          <p>
+            ご来場いただきました皆様、ご支援・ご協力いただきました皆様に、
+            団員一同心より御礼申し上げます。
+          </p>
+      
+          <p>
+            今後とも福井大学フィルハーモニー管弦楽団をよろしくお願いいたします。
+          </p>
+      
+          <p>
+            <a href="{{ '/past_concert.html' | relative_url }}">
+              過去の定期演奏会はこちら
+            </a>
+          </p>
+        </div>
+      
+      {% elsif upcoming_count == 0 %}
+      
         <div class="card">
           <h2 class="heading">演奏会のお知らせ</h2>
           <p>今後の演奏会については、決まり次第お知らせします。</p>
         </div>
+      
       {% endif %}
 
       
