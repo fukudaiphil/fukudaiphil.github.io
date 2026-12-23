@@ -8,7 +8,7 @@
   {% elsif event.status == "cancelled" %}
     <p>開催中止</p>
   {% elsif event.status == "closed" %}
-    <p>販売・参加受付は終了しました。</p>
+    <p>販売受付は終了しました。</p>
   {% endif %}
   
   {% if event.flyer and event.flyer != "" %}
@@ -20,6 +20,9 @@
 
   {% if event.conductor and event.conductor != "" %}
     <p>指揮：{{ event.conductor | escape }}</p>
+  {% endif %}
+  {% if event.soloist and event.soloist != "" %}
+    <p>ソリスト：{{ event.soloist | escape }}</p>
   {% endif %}
 
   {% if event.date and event.date != "" %}
@@ -59,11 +62,6 @@
     {% if event.ticket_url and event.ticket_url != "" %}
       <p>
         <a href="{{ event.ticket_url | escape }}">チケットを購入する</a>
-      </p>
-    {% endif %}
-    {% if event.registration_url and event.registration_url != "" %}
-      <p>
-        <a href="{{ event.registration_url | escape }}">参加を申し込む</a>
       </p>
     {% endif %}
   {% endif %}
