@@ -27,7 +27,7 @@
 - id: "concert-074"
   type: "regular"
   title: "第74回定期演奏会"
-  status: "announced"
+  status: "finished"
   date: "2026-12-20"
   open_time: "13:00"
   start_time: "13:30"
