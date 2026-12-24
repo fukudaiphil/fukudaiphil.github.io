@@ -5,33 +5,172 @@
 # date は記事の掲載日です。開催日は本文に書きます。
 # 画像やリンクがなければ "" のままにします。
 
-- id: "news-gc"
+- id: "news-geikosai-2026"
+  published: true
+  date: "2026-11-08"
+  category: "活動報告"
+  title: "北陸三県大学 学生交歓芸術祭 -管弦楽部門- 2026に参加しました"
+  body: |
+    2026年11月、富山県にて開催された芸交祭に参加いたしました。
+    他大学の皆様と交流しながら演奏する貴重な機会となりました。
+  image: ""
+  image_alt: ""
+  link_url: ""
+  link_text: ""
+
+- id: "news-gc-2026"
   published: true
   date: "2026-10-26"
   category: "団からのお知らせ"
-  title: "Giving Campaignへのご支援のお礼"
+  title: "Giving Campaign 2026へのご支援のお礼"
   body: |
-    Giving Campaignは終了いたしました。
+    2026年10月16日から25日まで、「Giving Campaign 2026」に参加いたしました。
     たくさんのご投票・ご寄附をいただき、誠にありがとうございました。
     皆さまからの温かいご支援に、団員一同心より感謝申し上げます。
     今後とも福井大学フィルハーモニー管弦楽団をよろしくお願いいたします。
   image: ""
   image_alt: ""
   link_url: "https://www.instagram.com/share/NPSoNQMLI"
-  link_text: ""
+  link_text: "Instagramの投稿はこちら"
 
-- id: "news-obog-concert-01"
+- id: "news-obog-2026"
   published: true
   date: "2026-9-5"
   category: "活動報告"
-  title: "第1回 現役・OB・OG合同演奏会を開催しました"
+  title: "第1回 現役・OBOG合同演奏会を開催しました"
   body: |
-    2026年9月5日、現役団員とOB・OGによる合同演奏会を開催しました。
-    世代を超えて、ともに演奏する機会となりました。ご参加いただいた皆さま、開催にご協力いただいた皆さまに感謝申し上げます。
-  image: "/assets/images/news/obog-concert-01.jpg"
-  image_alt: "第1回 現役・OBOG合同演奏会"
+    2026年9月5日、福井大学100周年記念館にて、現役団員とOB・OGによる合同演奏会を開催しました。
+    カリンニコフ／交響曲第1番を演奏し、演奏後には交流会も行いました。
+    世代を超えて、ともに演奏する機会となりました。
+    ご参加いただいた皆さま、開催にご協力いただいた皆さまに感謝申し上げます。
+  # image: "/assets/images/news/obog-concert-01.jpg"
+  # image_alt: "第1回 現役・OBOG合同演奏会"
   link_url: "https://www.instagram.com/share/ER7cinARb"
-  link_text: ""
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-gakusai-2026"
+  published: true
+  date: "2026-05-23"
+  category: "活動報告"
+  title: "学祭でポケットコンサートとパフェ販売を行いました"
+  body: |
+    2026年5月23日の学祭（越祭2026）にて、学生食堂でポケットコンサートを開催いたしました。
+    ハリー・ポッター・ハイライト、Spirited Away、ハンガリー舞曲 第5番などを演奏いたしました。
+    あわせて、出店でパフェ販売も行いました。お越しいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DYoZalpyRyE/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-welcome-2026"
+  published: true
+  date: "2026-04-27"
+  category: "活動報告"
+  title: "2026年度の新歓イベントを行いました"
+  body: |
+    2026年4月に、サークル博覧会への参加、お花見、楽器体験などの新歓イベントを行いました。
+    4月10日のお花見は雨のため予定を変更し、100周年記念館でのたこ焼きパーティーと楽器体験、ミニコンサートを実施いたしました。
+    参加してくださった新入生の皆様、ありがとうございました。初心者の方、他大学の方、1年生でない方も歓迎しています。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DWN7R6bk-eR/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-entrance-2026"
+  published: true
+  date: "2026-04-06"
+  category: "活動報告"
+  title: "入学式で演奏しました"
+  body: |
+    2026年4月6日の入学式にて、医学部の皆様と合同で演奏いたしました。
+    新入生の皆様、ご入学おめでとうございます。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DW0Zx4XjAJW/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-echizen-ono-2025"
+  published: true
+  date: "2025-11-24"
+  category: "活動報告"
+  title: "越前大野で演奏会を行いました"
+  body: |
+    2025年11月24日、学びの里「めいりん」講堂にて、「福大フィルがやってくる！ in 越前大野」を開催いたしました。
+    魔女の宅急便メドレー、サウンド・オブ・ミュージックより、「ふるさと」、組曲《惑星》より「木星」を演奏いたしました。
+    お越しいただいた皆様、開催にご協力いただいた大野公民館の皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DRSJfE0k-_2/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-geikosai-2025"
+  published: true
+  date: "2025-11-22"
+  category: "活動報告"
+  title: "北陸三県大学 学生交歓芸術祭 2025に参加しました"
+  body: |
+    2025年11月、福井県にて開催された芸交祭に参加いたしました。
+    他大学の皆様と交流しながら演奏する貴重な機会となりました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DRW9CYykyZM/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-seiren-planet-2025"
+  published: true
+  date: "2025-09-20"
+  category: "活動報告"
+  title: "セーレンプラネットでコンサートを行いました"
+  body: |
+    2025年9月20日、セーレンプラネット ドームシアターにて、首席奏者によるコンサートを開催いたしました。
+    きらきら星変奏曲や、組曲《惑星》より「木星」などを演奏いたしました。
+    お越しいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DOskEfSE62Q/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-keirokai-2025"
+  published: true
+  date: "2025-09-15"
+  category: "活動報告"
+  title: "大野地区敬老会で演奏しました"
+  body: |
+    2025年9月15日の敬老の日に開催された、大野地区敬老会にて演奏いたしました。
+    温かい笑顔と拍手に包まれ、心に残るひとときを過ごすことができました。
+    お聴きいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DPAzKLbE6CD/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-gakusai-2025"
+  published: true
+  date: "2025-05-25"
+  category: "活動報告"
+  title: "学祭でポケットコンサートとパフェ販売を行いました"
+  body: |
+    2025年5月24日・25日の学祭（越祭2025）にて、食堂ホールでポケットコンサートを開催いたしました。
+    1年生にとっては初舞台となり、団員3名が学生指揮者として出演いたしました。
+    25日には、福井大学吹奏楽部・医学部管弦楽団・ジャズ研究会との合同アンサンブルも行いました。
+    あわせてパフェ販売「Phil Parfait」も行いました。お越しいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DJyuc1ezwBc/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-welcome-2025"
+  published: true
+  date: "2025-04-28"
+  category: "活動報告"
+  title: "2025年度の新歓イベントを行いました"
+  body: |
+    2025年4月、入学式での演奏、お花見、楽器体験などの新歓イベントを行いました。
+    参加してくださった新入生の皆様、ありがとうございました。初心者の方、他大学の方、1年生でない方も歓迎しています。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DHSuogjTH4A/"
+  link_text: "Instagramの投稿はこちら"
 
 - id: "news-honorary-conductor"
   published: true
@@ -46,3 +185,153 @@
   image_alt: "木許裕介氏 名誉指揮者就任のお知らせ文書"
   link_url: "https://www.chunichi.co.jp/article/1009524"
   link_text: "関連する中日新聞の記事"
+
+  - id: "news-geikosai-2024"
+  published: true
+  date: "2024-11-06"
+  category: "活動報告"
+  title: "北陸三県大学 学生交歓芸術祭 -管弦楽部門- 2024に参加しました"
+  body: |
+    2024年11月、富山県で開催された芸交祭に参加いたしました。
+    他大学の皆様と交流しながら演奏する貴重な機会となりました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DCCLt3cT-nm/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-seseragi-2024"
+  published: true
+  date: "2024-09-21"
+  category: "活動報告"
+  title: "せせらぎ秋まつりで演奏しました"
+  body: |
+    2024年9月21日、永平寺町のせせらぎふれあい会館で開催された「せせらぎ秋まつり」にて、少人数の管弦混合アンサンブルで演奏いたしました。
+    パイレーツ・オブ・カリビアンより「彼こそが海賊」、威風堂々第1番などを演奏いたしました。
+    お聴きいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/DAFaTiQz0g_/"
+  link_text: "Instagramの投稿はこちら"
+
+
+- id: "news-welcome-2024"
+  published: true
+  date: "2024-04-06"
+  category: "活動報告"
+  title: "2024年度の新歓イベントを行いました"
+  body: |
+    2024年4月、お花見や楽器体験などの新歓イベントを行いました。履修登録の相談も行いました。
+    参加してくださった新入生の皆様、ありがとうございました。初心者の方、他大学の方、1年生でない方も歓迎しています。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/C5LASxjPXnB/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-gakusai-2023"
+  published: true
+  date: "2023-05-27"
+  category: "活動報告"
+  title: "学祭で演奏しました"
+  body: |
+    2023年5月27日の学祭にて、食堂ホールで演奏いたしました。新入生にとっては初舞台となりました。
+    天国と地獄、ディズニープリンセスメドレー、Spirited Awayなどを演奏いたしました。
+    お聴きいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/Cs7cz55PZim/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-welcome-2023"
+  published: true
+  date: "2023-04-07"
+  category: "活動報告"
+  title: "2023年度の新歓イベントを行いました"
+  body: |
+    2023年4月、足羽川桜並木でのお花見や楽器体験などの新歓イベントを行いました。
+    参加してくださった新入生の皆様、ありがとうございました。初心者の方、他大学の方、1年生でない方も歓迎しています。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/CqR0F71PrUG/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-gakusai-2022"
+  published: true
+  date: "2022-05-29"
+  category: "活動報告"
+  title: "大学祭で演奏しました"
+  body: |
+    2022年5月の大学祭にて演奏いたしました。新入生にとっては初舞台となりました。
+    魔女の宅急便メドレー、ラデツキー行進曲などを演奏いたしました。
+    お聴きいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/CeH9el0rIIB/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-welcome-2022"
+  published: true
+  date: "2022-04-11"
+  category: "活動報告"
+  title: "2022年度の新歓イベントを行いました"
+  body: |
+    2022年4月に楽器体験を行いました。
+    参加してくださった皆様、ありがとうございました。初心者の方、他大学の方、1年生でない方も歓迎しています。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/CcIFbQ6Pdqy/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-welcome-2021"
+  published: true
+  date: "2021-07-02"
+  category: "活動報告"
+  title: "2021年度の新歓イベントを行いました"
+  body: |
+    活動が再開しました。
+    2021年6月25日・7月2日、教育棟2号館3階にて楽器体験を行いました。
+    参加してくださった皆様、ありがとうございました。初心者の方、他大学の方、1年生でない方も歓迎しています。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/CQOB8z2HroR/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-minna-orchestra-2019"
+  published: true
+  date: "2019-11-23"
+  category: "活動報告"
+  title: "「みんなのオーケストラ！」を開催しました"
+  body: |
+    2019年11月23日、みくに未来ホールにて「みんなのオーケストラ！」を開催いたしました。
+    中高生の皆様にもご参加いただき、指揮者体験・楽器体験も行いました。
+    ご参加いただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/B5T7LfLHZcq/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-geikosai-2019"
+  published: true
+  date: "2019-11-11"
+  category: "活動報告"
+  title: "第69回北陸三県大学 学生芸術交歓祭を主幹しました"
+  body: |
+    2019年11月、当団が主幹を担当し、第69回北陸三県大学 学生芸術交歓祭（芸交祭）を開催いたしました。
+    パート別合演、アンサンブル、1年オケ、レギュラーオケ、全体合同演奏を行いました。
+    ご参加いただいた他大学の皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/B4tV6bcHx-Q/"
+  link_text: "Instagramの投稿はこちら"
+
+- id: "news-ensemble-2019"
+  published: true
+  date: "2019-03-10"
+  category: "活動報告"
+  title: "アンサンブルコンサートを開催しました"
+  body: |
+    2019年3月10日、福井市ハピリンホールにてアンサンブルコンサートを開催いたしました。
+    お越しいただいた皆様、ありがとうございました。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/p/BuyeJyeg8Ws/"
+  link_text: "Instagramの投稿はこちら"
