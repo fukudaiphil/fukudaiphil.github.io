@@ -5,16 +5,42 @@
 # date は記事の掲載日です。開催日は本文に書きます。
 # 画像やリンクがなければ "" のままにします。
 
-- id: "news-001"
+- id: "news-gc"
   published: true
-  date: "2026-10-02"
+  date: "2026-10-26"
+  category: "団からのお知らせ"
+  title: "Giving Campaignへのご支援のお礼"
+  body: |
+    Giving Campaignは終了いたしました。
+    たくさんのご投票・ご寄附をいただき、誠にありがとうございました。
+    皆さまからの温かいご支援に、団員一同心より感謝申し上げます。
+    今後とも福井大学フィルハーモニー管弦楽団をよろしくお願いいたします。
+  image: ""
+  image_alt: ""
+  link_url: "https://www.instagram.com/share/NPSoNQMLI"
+  link_text: ""
+
+- id: "news-obog-concert-01"
+  published: true
+  date: "2026-9-5"
+  category: "活動報告"
+  title: "第1回 現役・OB・OG合同演奏会を開催しました"
+  body: |
+    2026年9月5日、現役団員とOB・OGによる合同演奏会を開催しました。
+    世代を超えて、ともに演奏する機会となりました。ご参加いただいた皆さま、開催にご協力いただいた皆さまに感謝申し上げます。
+  image: "/assets/images/news/obog-concert-01.jpg"
+  image_alt: "第1回 現役・OBOG合同演奏会"
+  link_url: "https://www.instagram.com/share/ER7cinARb"
+  link_text: ""
+
+- id: "news-honorary-conductor"
+  published: true
+  date: "2024-11-23"
   category: "団からのお知らせ"
   title: "木許裕介氏 名誉指揮者就任のお知らせ"
   body: |
     福井大学フィルハーモニー管弦楽団は、2024年11月23日、木許裕介氏に「名誉指揮者（Conductor Emeritus）」の称号を贈りました。
-
     木許氏には2015年から指揮をお願いし、2019年には当団の常任指揮者に就任いただきました。コロナ禍で活動が制限された時期にも団員に寄り添い、活動を支えてくださいました。
-
     10年にわたる当団へのご貢献に、心より感謝申し上げます。詳しくは、以下のお知らせ文書をご覧ください。
   image: "/assets/images/news/honorary-conductor-announcement.jpg"
   image_alt: "木許裕介氏 名誉指揮者就任のお知らせ文書"
