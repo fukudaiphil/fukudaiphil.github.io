@@ -186,7 +186,7 @@
   link_url: "https://www.chunichi.co.jp/article/1009524"
   link_text: "関連する中日新聞の記事"
 
-  - id: "news-geikosai-2024"
+- id: "news-geikosai-2024"
   published: true
   date: "2024-11-06"
   category: "活動報告"
